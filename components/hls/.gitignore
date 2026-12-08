@@ -22,3 +22,9 @@ _ide/.wsdata
 .cache/
 .compile_commands/
 
+_ide/workspace_journal*.py
+.rigel_lopper
+_ide/logs
+_ide/.wsdata
+.rigel_lopper
+
