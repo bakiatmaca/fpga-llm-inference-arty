@@ -2,14 +2,11 @@
 
 LLM inference runtime for the Digilent Arty A7-100T, an Artix-7 board with no hard CPU. The runtime runs on a MicroBlaze V softcore and offloads the heavy work to a single Vitis HLS accelerator IP (`matvec_i8`).
 
-<!--  comming soon
-
 ## Blog posts
 
 - Part 1: stories15M, 53 token/s [English](https://medium.com/@bakituranatmaca/llm-inference-with-a-softcore-on-a-constrained-fpga-stories15m-53-tokens-86cf2b6c6423), [Türkçe](https://medium.com/@bakituranatmaca/fpga-softcore-llm-inference-stories15m-53-tokens-a30d7e83b45b)
 - Part 2: SmolLM2-135M-Instruct Chat Mode [English](https://medium.com/@bakituranatmaca/llm-inference-with-a-softcore-on-a-constrained-fpga-smollm2-135m-instruct-chat-mode-043476de3b44), [Türkçe](https://medium.com/@bakituranatmaca/fpga-softcore-llm-inference-smollm2-135m-instruct-chat-mode-56d71527e5a5)
 
---->
 
 ## Results
 
@@ -33,7 +30,7 @@ LLM inference runtime for the Digilent Arty A7-100T, an Artix-7 board with no ha
 | Path | Contents |
 |---|---|
 | `components/hls/` | `matvec_i8` IP source and testbench |
-| `components/rtl/` | block design |
+| `components/rtl/` | Block Design *(Attention: re-create the HDL wrapper in the project)* |
 | `runtime/` | C inference runtime variants for MicroBlaze V. The header section of the C variant file contains the Python reference (oracle) file name |
 | `reference/` | Python reference runtime variants |
 | `tools/` | model export (`export_lqf.py`) and Ethernet loader (`eth_load.py`), host side |
@@ -107,7 +104,7 @@ mrd -bin -file dumplogits.bin [LOGITS_ADDR] [VOCAB_SIZE]
 ```
 
 ### More details
-
+- [Early On-Board Benchmarks (Arty A7-100T)](https://gist.github.com/bakiatmaca/b7fd26cf0e17ab4da891ee31ad53b11c)
 - [Speed progression: stories15M (Arty A7-100T)](https://gist.github.com/bakiatmaca/07a996ffaadd471c52659c7d7749b92e)
 - [Division of labor: softcore and hardware](https://gist.github.com/bakiatmaca/14b8b8bff2631d6944f1361b06c970de)
 
