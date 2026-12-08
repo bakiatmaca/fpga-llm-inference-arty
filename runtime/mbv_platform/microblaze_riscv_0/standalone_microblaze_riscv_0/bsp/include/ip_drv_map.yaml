@@ -1,0 +1,15 @@
+axi_ethernetlite_0:
+- axi_ethernetlite
+- emaclite
+axi_uartlite_0:
+- axi_uartlite
+- uartlite
+matvec_i8_0:
+- matvec_i8
+- matvec_i8
+mdm_1:
+- mdm_riscv
+- uartlite
+microblaze_riscv_0_local_memory_dlmb_bram_if_cntlr:
+- lmb_bram_if_cntlr
+- bram

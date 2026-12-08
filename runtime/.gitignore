@@ -1,0 +1,26 @@
+# Ignore build output directory
+/build
+/export
+
+# Ignore object files and dependent files
+.o
+.d
+
+#Ignore logs folder and log files
+/logs
+.log
+.ninja_log
+
+#Ignore lock files
+.lock
+
+.bin
+.pdi
+.vitisWorkspace.json
+
+_ide/workspace_journal*.py
+.rigel_lopper
+_ide/logs
+_ide/.wsdata
+.rigel_lopper
+

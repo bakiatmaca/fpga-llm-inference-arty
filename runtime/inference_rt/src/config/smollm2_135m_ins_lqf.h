@@ -1,0 +1,12 @@
+#ifndef SmolLM2_135M_Instruct_LQF
+#define SmolLM2_135M_Instruct_LQF
+
+#define MODEL_CONFIG_DIM 576u
+#define MODEL_CONFIG_N_HEADS 9u
+#define MODEL_CONFIG_N_KV_HEADS 3u
+#define MODEL_CONFIG_HIDDEN_DIN 1536u
+#define MODEL_CONFIG_SEQ_LEN 1536u
+#define MODEL_CONFIG_VOCAB_SIZE 49152u
+
+
+#endif // SmolLM2_135M_Instruct_LQF

@@ -1,0 +1,4 @@
+set(DRIVER_INSTANCES "ethernet@40e00000")
+set(DRIVER_PROP_0_LIST "xlnx,axi-ethernetlite-3.0;0x40e00000;0x1;0x1;0x1;0x0;0xffff;0xffff")
+set(DRIVER_OPTPROP_0_LIST "")
+list(APPEND TOTAL_DRIVER_PROP_LIST DRIVER_PROP_0_LIST)

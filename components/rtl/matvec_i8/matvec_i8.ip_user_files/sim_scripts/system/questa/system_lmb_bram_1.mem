@@ -1,0 +1,16 @@
+// Mem file initialization records.
+//
+// SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+// Vivado v2025.2 (64-bit)
+// Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+// Created on Thursday December 03, 2026 - 12:41:25 pm, from:
+//
+//     Map file     - /home/dfix/workspace/Lxport/codes/fpga-llm-inference-arty/components/rtl/matvec_i8/matvec_i8.gen/sources_1/bd/system/system.bmm
+//     Data file(s) - /home/dfix/workspace/Lxport/codes/fpga-llm-inference-arty/components/rtl/matvec_i8/matvec_i8.gen/sources_1/bd/system/ip/system_microblaze_riscv_0_4/data/riscv_bootloop.elf
+//
+// Address space 'system_i_microblaze_riscv_0.system_i_microblaze_riscv_0_local_memory_lmb_bram_ADDR_SPACE', bit lane [31:0].
+//
+// Bus width = 32 bits, number of bus blocks = 1.
+
+@0000000000000000
+    0000006F

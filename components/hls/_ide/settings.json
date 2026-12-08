@@ -1,0 +1,7 @@
+{
+    "clangd.fallbackFlags": [
+        "-I/home/dfix/devs-home/vivado-dev/Xilinx/2025.2/Vitis/include",
+        "-I/home/dfix/devs-home/vivado-dev/Xilinx/2025.2/Vitis/include/etc",
+        "-I/home/dfix/devs-home/vivado-dev/Xilinx/2025.2/Vitis/lnx64/tools/auto_cc/include"
+    ]
+}
