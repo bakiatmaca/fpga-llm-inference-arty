@@ -108,6 +108,9 @@ mrd -bin -file dumplogits.bin [LOGITS_ADDR] [VOCAB_SIZE]
 - [Speed progression: stories15M (Arty A7-100T)](https://gist.github.com/bakiatmaca/07a996ffaadd471c52659c7d7749b92e)
 - [Division of labor: softcore and hardware](https://gist.github.com/bakiatmaca/14b8b8bff2631d6944f1361b06c970de)
 
+### SmolLM2-135M-Instruct Chat Mode Demo
+![Demo: SmolLM2-135M-Instruct Chat Mode Demo on Artix-7 XC7A100T](assets/arty_smolLM2_135M_Instruct_chat_mode.gif)
+
 ## Limitations
 
 - Greedy decoding only (no temperature / top-p).
@@ -122,7 +125,7 @@ The HLS accelerator code and test tools were written with the help of an AI assi
 
 ## License
 
-MIT. See `LICENSE`.
+MIT. See [LICENSE](LICENSE).
 
 ## Acknowledgements
 
